@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "623A",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-10-31",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2025-11-30",
   "sales": 34941218000,
@@ -16,7 +16,7 @@
   "shares": 11250000,
   "eps": 113.84871111111111,
   "bps": 492.3288,
-  "div": 0,
+  "div": 25,
   "salesGrowth": 0.234467956144917,
   "opmStd": 0.005033954035849646,
   "grossMargin": 0.17695250348742853,

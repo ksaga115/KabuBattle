@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "4838",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2026-06-30",
   "sales": 23366771000,
@@ -31,7 +31,7 @@
   "invTurnover": 57.12504461600896,
   "retainedRatio": 0.190666778618349,
   "goodwillRatio": 0.1982912640024556,
-  "ppeRatio": 0.09301798134782344,
+  "ppeRatio": 0.06944978235523581,
   "capexToDep": 0.708954347162068,
   "sgaRatio": 0.04721559517145095,
   "roic": 0.16130966137258626,

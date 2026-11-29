@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "2930",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2026-08-31",
   "sales": 13050942000,
@@ -63,7 +63,7 @@
    "CurrentLiabilities": "quarterly",
    "Inventory": "quarterly",
    "RetainedEarnings": "quarterly",
-   "TotalDebt": "quarterly",
+   "TotalDebt": "annual",
    "NetPPE": "quarterly",
    "GoodwillAndOtherIntangibleAssets": "quarterly",
    "InvestedCapital": "quarterly",

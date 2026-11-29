@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "2999",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-10-31",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2026-05-31",
   "sales": 18630047000,
@@ -65,7 +65,7 @@
    "NetPPE": "quarterly",
    "GoodwillAndOtherIntangibleAssets": "quarterly",
    "InvestedCapital": "quarterly",
-   "TreasurySharesNumber": "quarterly"
+   "TreasurySharesNumber": "annual"
   }
  }
 }

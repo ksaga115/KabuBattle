@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "7611",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2026-08-31",
   "sales": 65562602000,
@@ -17,7 +17,7 @@
   "eps": 139.28414871046658,
   "bps": 739.8791569473677,
   "div": 57,
-  "salesGrowth": 0.09639044688779763,
+  "salesGrowth": 0.11905776393481537,
   "opmStd": 0.015877754251163168,
   "grossMargin": 0.6871370815941685,
   "fcf": 3949233000,
@@ -36,7 +36,7 @@
   "buyback": 0.000023611021417362294,
   "treasuryRatio": 0.05917219171538672,
   "sources": {
-   "salesGrowth": "前年同期比",
+   "salesGrowth": "年次の前年比",
    "opmStd": "四半期",
    "TotalRevenue": "trailing",
    "OperatingIncome": "trailing",

@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "2435",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-11-29",
  "ttm": {
   "fiscalId": "2026-06-30",
   "sales": 18252000000,
@@ -30,7 +30,7 @@
   "currentRatio": 0.7519251925192519,
   "retainedRatio": 0.056625412146987145,
   "goodwillRatio": 0.008744683901180293,
-  "ppeRatio": 0.700004778515793,
+  "ppeRatio": 0.6086395565537344,
   "capexToDep": 1.5924170616113744,
   "roic": 0.061106059353558735,
   "payout": 0.09336099585062241,

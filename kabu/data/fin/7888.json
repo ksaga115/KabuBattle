@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "7888",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-06",
  "ttm": {
   "fiscalId": "2026-05-31",
   "sales": 97979000000,
@@ -16,7 +16,7 @@
   "shares": 30483763,
   "eps": 24.86569653490614,
   "bps": 1139.295040444974,
-  "div": 44,
+  "div": 30,
   "salesGrowth": 0.05562818944793557,
   "opmStd": 0.016626321235369536,
   "grossMargin": 0.17336367997223895,

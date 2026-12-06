@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "code": "6492",
  "source": "yahoo-fundamentals",
- "updatedAt": "2026-11-22",
+ "updatedAt": "2026-12-06",
  "ttm": {
   "fiscalId": "2026-09-30",
   "sales": 11525000000,
@@ -18,7 +18,7 @@
   "bps": 8594.62961683599,
   "div": 130,
   "salesGrowth": 0.10287565816119892,
-  "opmStd": 0.03280235616228475,
+  "opmStd": 0.03017225888721017,
   "grossMargin": 0.3961822125813449,
   "fcf": 1562000000,
   "fcfMargin": 0.13553145336225597,
